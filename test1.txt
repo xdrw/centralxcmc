@@ -1,6 +1,8 @@
-JUST A TEST
+# JUST A TEST 
+## &dJUST A TEST ### JUST A TEST
+&k JUST A TEST 
 
-> General
+## &eGeneral
  - Updated/disabled relevant mods to match server profile
  - No more unintentional key conflicts, included default bindings map (see below)
  - Fixed eating animations
@@ -10,17 +12,17 @@ JUST A TEST
  - The custom resources made by me are now installed as a resourcepack. It means you wont need to download anything when joining the server, provided I haven't added any new textures since this post. When I do add more, I'll make sure to post the pack here so you can continue to avoid an additional loading screen on world join, if you so wish.
  - Many, many improvements to default mod options to make gameplay/setup more seamless.
 
-> Quality
+## &eQuality
  - Added custom music tracks that play when initiating wild, NPC and PvP cobblemon battles
  - Improved world ambiance
  - Added a soft glow to ores underground
  - Improved Journeymap rendering and shipped with customised profile instead of selfishly hogging it to myself (by accident)
  - Implemented a bunch of new idle and battle animations for a variety of Cobblemon.
 
-> Performance
+## &ePerformance
  - Improved Resource pack structure to reduce load-times across the board. This was only possible because no one has complained or made any preferences known regarding the resource packs. If you can't stand any of the changes and don't know how to disable them now, please let me know.
  - Added a LOW shader preset for users with bad graphics cards that prioritises performance without compromising (too much) on the intended visual style of the modpack. Will increase visual artifacting and flickering.
 
- - The above is NOT recommended for users with modern graphics cards. This preset is unlikely to be more than marginally beneficial unless you're sitting at ~25-30 FPS on the normal shader settings. If you're seeking substantial FPS improvements, you're likely better off reducing Distant Horizon settings instead.
+ > &c The above is NOT recommended for users with modern graphics cards. This preset is unlikely to be more than marginally beneficial unless you're sitting at ~25-30 FPS on the normal shader settings. If you're seeking substantial FPS improvements, you're likely better off reducing Distant Horizon settings instead.
 
- - Slightly tweaked default distant horizons settings for a minor performance boost with essentially zero visual degradation.
+ > &c Slightly tweaked default distant horizons settings for a minor performance boost with essentially zero visual degradation.
